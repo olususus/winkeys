@@ -1,0 +1,2226 @@
+{
+  "updated": "2026-05-14",
+  "total": 222,
+  "keys": [
+    {
+      "id": 1,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "M6TF9-8XQ2M-YQK9F-7TBB2-XGG88",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 2,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "MRX3F-47B9T-2487J-KWKMF-RPWBY",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 3,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "QC986-27D34-6M3TY-JJXP9-TBGMD",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 4,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "CM3HY-26VYW-6JRYC-X66GX-JVY2D",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 5,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "DP7CM-PD6MC-6BKXT-M8JJ6-RPXGJ",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 6,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "F4297-RCWJP-P482C-YY23Y-XH8W3",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 7,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "HH7VV-6P3G9-82TWK-QKJJ3-MXR96",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 8,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "HCQ9D-TVCWX-X9QRG-J4B2Y-GR2TT",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 9,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "K2CXT-C6TPX-WCXDP-RMHWT-V4TDT",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 10,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "QHYXK-JCJRX-XXY8Y-2KX2X-CCXGD",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 11,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "MFBF7-2CK8B-93MDB-8MR7T-4QRCQ",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 12,
+      "name": "Windows XP Pro SP3 VOL",
+      "key": "T72KM-6GWBP-GX7TD-CXFT2-7WT2B",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume"
+    },
+    {
+      "id": 13,
+      "name": "Windows XP Pro SP3 VLK",
+      "key": "TQMCY-42MBK-3R4YG-478KD-7FY3M",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "VLK",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume License Key"
+    },
+    {
+      "id": 14,
+      "name": "Windows XP Pro SP3 VLK",
+      "key": "DG8FV-B9TKY-FRT9J-6CRCC-XPQ4G",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "VLK",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume License Key"
+    },
+    {
+      "id": 15,
+      "name": "Windows XP Pro SP3 VLK",
+      "key": "RFYPJ-BKXH2-26FWP-WB6MT-CYH2Y",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "VLK",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume License Key"
+    },
+    {
+      "id": 16,
+      "name": "Windows XP Pro SP3 VLK",
+      "key": "T44H2-BM3G7-J4CQR-MPDRM-BWFWM",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "VLK",
+      "arch": "x86/x64",
+      "notes": "SP3 Volume License Key"
+    },
+    {
+      "id": 17,
+      "name": "Windows XP Pro SP3 OEM THTF",
+      "key": "M68XC-TX2C9-PKK8H-GP8JH-RC8XB",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "OEM",
+      "arch": "x86/x64",
+      "notes": "SP3 OEM THTF"
+    },
+    {
+      "id": 18,
+      "name": "Windows XP Pro SP3 OEM Compaq",
+      "key": "KYKVX-86GQG-2MDY9-F6J9M-K42BQ",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "OEM",
+      "arch": "x86/x64",
+      "notes": "SP3 OEM Compaq"
+    },
+    {
+      "id": 19,
+      "name": "Windows XP Pro OEM Fujitsu",
+      "key": "C873T-F3X3M-9F6TR-J26GM-YTKKD",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "OEM",
+      "arch": "x86/x64",
+      "notes": "OEM Fujitsu"
+    },
+    {
+      "id": 20,
+      "name": "Windows XP Pro SP3 OEM Founder",
+      "key": "F4G2M-BH2JF-GTGJW-W82HY-VMRRQ",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "OEM",
+      "arch": "x86/x64",
+      "notes": "SP3 OEM Founder"
+    },
+    {
+      "id": 21,
+      "name": "Windows XP Pro OEM",
+      "key": "XJM6Q-BQ8HW-T6DFB-Y934T-YD4YT",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "OEM",
+      "arch": "x86/x64",
+      "notes": "Professional OEM"
+    },
+    {
+      "id": 22,
+      "name": "Windows XP Pro OEM",
+      "key": "WRKF9-4FQ88-XTQYB-8KV6J-7TJR8",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "OEM",
+      "arch": "x86/x64",
+      "notes": "Professional OEM"
+    },
+    {
+      "id": 23,
+      "name": "Windows XP Pro DELL OEM",
+      "key": "FCPYD-TTDDM-T2QBH-9J2P3-BT38Y",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "OEM",
+      "arch": "x86/x64",
+      "notes": "DELL Pro OEM"
+    },
+    {
+      "id": 24,
+      "name": "Windows XP Pro DELL OEM",
+      "key": "R7C49-9PCJJ-W9MJ7-3C6K2-KFWRD",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "OEM",
+      "arch": "x86/x64",
+      "notes": "DELL Pro OEM"
+    },
+    {
+      "id": 25,
+      "name": "Windows XP Pro DELL OEM",
+      "key": "KJF4F-BFB3M-6F2GY-R3RF4-JVPDD",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "OEM",
+      "arch": "x86/x64",
+      "notes": "DELL Pro OEM"
+    },
+    {
+      "id": 26,
+      "name": "Windows XP Home OEM",
+      "key": "JQ4T4-8VM63-6WFBK-KTT29-V8966",
+      "edition": "Home",
+      "version": "XP",
+      "type": "OEM",
+      "arch": "x86/x64",
+      "notes": "Home OEM"
+    },
+    {
+      "id": 27,
+      "name": "Windows XP Home Retail",
+      "key": "RH6M6-7PPK4-YR86H-YFFFX-PW8M8",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Home Retail"
+    },
+    {
+      "id": 28,
+      "name": "Windows XP Home DELL OEM",
+      "key": "FP2TC-MJ2CP-32J8T-FP3BY-RW6K6",
+      "edition": "Home",
+      "version": "XP",
+      "type": "OEM",
+      "arch": "x86/x64",
+      "notes": "Home DELL OEM"
+    },
+    {
+      "id": 29,
+      "name": "Windows XP Home SP2",
+      "key": "J76RR-MY44M-VTJ9T-6PMWX-FH88T",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home SP2"
+    },
+    {
+      "id": 30,
+      "name": "Windows XP Media Center",
+      "key": "C4BH3-P4J7W-9MT6X-PGKC8-J4JTM",
+      "edition": "Media Center",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Media Center Edition"
+    },
+    {
+      "id": 31,
+      "name": "Windows XP Media Center",
+      "key": "B2Y39-43MG6-MMGRG-7VKCF-VXMCM",
+      "edition": "Media Center",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Media Center Edition"
+    },
+    {
+      "id": 32,
+      "name": "Windows XP Pro Corp",
+      "key": "XP8BF-F8HPF-PY6BX-K24PJ-TWT6M",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Corporate",
+      "arch": "x86/x64",
+      "notes": "Professional Corp"
+    },
+    {
+      "id": 33,
+      "name": "Windows XP Pro Retail",
+      "key": "CD87T-HFP4C-V7X7H-8VY68-W7D7M",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Professional Retail"
+    },
+    {
+      "id": 34,
+      "name": "Windows XP Pro SP2 VOL",
+      "key": "CCMWP-99T99-KCY96-FGKBW-F9WJT",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Professional SP2 VOL"
+    },
+    {
+      "id": 35,
+      "name": "Windows XP Pro SP3",
+      "key": "V2C47-MK7JD-3R89F-D2KXW-VPK3J",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 36,
+      "name": "Windows XP Pro SP3",
+      "key": "T7C4Q-47VGM-R7J6B-VPJ84-JPJ93",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 37,
+      "name": "Windows XP Pro SP3",
+      "key": "FY32F-XF3B6-277BF-YWBQF-GVRX3",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 38,
+      "name": "Windows XP Pro SP3",
+      "key": "VQP4F-V47P8-BBDXK-R7K9Q-B42BB",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 39,
+      "name": "Windows XP Pro SP3",
+      "key": "TBHJK-W4DPH-9D267-H93VR-WMXQJ",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 40,
+      "name": "Windows XP Pro SP3",
+      "key": "JBH94-K6WKQ-YHTD6-XJFV9-WJP7Y",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 41,
+      "name": "Windows XP Pro SP3",
+      "key": "C626F-H4CCJ-PWR8R-2RB9K-3G3HD",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 42,
+      "name": "Windows XP Pro SP3",
+      "key": "HRCXT-BY6WB-VBM83-CMBXF-BVWYY",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 43,
+      "name": "Windows XP Pro SP3",
+      "key": "W733W-GWPGB-37X4T-BRD7P-JVT2D",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 44,
+      "name": "Windows XP Pro SP3",
+      "key": "VHBCM-H2YTW-TCYRR-QFTV6-XQQBG",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 45,
+      "name": "Windows XP Pro SP3",
+      "key": "XGVKJ-C8FB2-9GXXF-7DTG4-RYXFB",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 46,
+      "name": "Windows XP Pro SP3",
+      "key": "BMR29-HX9Y6-X6GTX-GKGGX-K8VV6",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 47,
+      "name": "Windows XP Pro SP3",
+      "key": "RHGJC-9CPJC-8M8F6-KYXCP-FRGC6",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 48,
+      "name": "Windows XP Pro SP3",
+      "key": "J3GMD-RMM3Q-HKC62-TV8Y8-246Q3",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP3"
+    },
+    {
+      "id": 49,
+      "name": "Windows XP Pro SP1",
+      "key": "RHKG3-8YW4W-4RHJG-83M4Y-7X9GW",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP1"
+    },
+    {
+      "id": 50,
+      "name": "Windows XP Pro SP1",
+      "key": "QW4HD-DQCRG-HM64M-6GJRK-8K83T",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP1"
+    },
+    {
+      "id": 51,
+      "name": "Windows XP Pro SP1",
+      "key": "PQTHM-RWBHR-3BPVW-TFB22-V8HXQ",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP1"
+    },
+    {
+      "id": 52,
+      "name": "Windows XP Pro SP1",
+      "key": "KQC2B-X683R-2CDXT-PQ7HQ-47MPT",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP1"
+    },
+    {
+      "id": 53,
+      "name": "Windows XP Pro SP1",
+      "key": "JFQYM-YJQFQ-VBRCY-4VV7W-QRXBY",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP1"
+    },
+    {
+      "id": 54,
+      "name": "Windows XP Pro SP1",
+      "key": "KMTTB-68H32-8MKRK-GBHKT-RKCP6",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP1"
+    },
+    {
+      "id": 55,
+      "name": "Windows XP Pro SP1",
+      "key": "CX7DD-4GX4Y-BTTR4-H88Y7-GQPWQ",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "SP1"
+    },
+    {
+      "id": 56,
+      "name": "Windows XP Pro Corp",
+      "key": "TGRH7-K6QR3-RT6J4-V36FP-869HT",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Corporate",
+      "arch": "x86/x64",
+      "notes": "Corporate"
+    },
+    {
+      "id": 57,
+      "name": "Windows XP Pro Corp",
+      "key": "WM88F-2KP6H-324MQ-D3R9R-FF36W",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Corporate",
+      "arch": "x86/x64",
+      "notes": "Corporate"
+    },
+    {
+      "id": 58,
+      "name": "Windows XP Pro Corp",
+      "key": "KD399-6T6JT-7XT3M-VYY68-K77Y6",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Corporate",
+      "arch": "x86/x64",
+      "notes": "Corporate"
+    },
+    {
+      "id": 59,
+      "name": "Windows XP Pro Corp",
+      "key": "RYB3M-46BYP-C6YKF-P8J7W-XPKYW",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Corporate",
+      "arch": "x86/x64",
+      "notes": "Corporate"
+    },
+    {
+      "id": 60,
+      "name": "Windows XP Pro Corp",
+      "key": "RV63Y-TR649-WWJ7R-9Y8KV-PVVKJ",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Corporate",
+      "arch": "x86/x64",
+      "notes": "Corporate"
+    },
+    {
+      "id": 61,
+      "name": "Windows XP Pro Corp",
+      "key": "VPFCF-X3HP9-C69WX-4XM23-JPXPG",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Corporate",
+      "arch": "x86/x64",
+      "notes": "Corporate"
+    },
+    {
+      "id": 62,
+      "name": "Windows XP Pro Corp",
+      "key": "RBBPB-VBWYP-R87JB-MBQ4T-8GP96",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Corporate",
+      "arch": "x86/x64",
+      "notes": "Corporate"
+    },
+    {
+      "id": 63,
+      "name": "Windows XP Pro Corp",
+      "key": "Q8CWH-73232-WV7J3-Y2YRY-64B68",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Corporate",
+      "arch": "x86/x64",
+      "notes": "Corporate"
+    },
+    {
+      "id": 64,
+      "name": "Windows XP Pro",
+      "key": "FCKGW-RHQQ2-YXRKT-8TG6W-2B7Q8",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Well-known generic key"
+    },
+    {
+      "id": 65,
+      "name": "Windows XP Pro",
+      "key": "WDGQX-WC2Y3-4R966-TK3H3-HXRB8",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 66,
+      "name": "Windows XP Pro",
+      "key": "F6HQW-Q3799-9CJXR-9P3YD-6CJJ6",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 67,
+      "name": "Windows XP Pro",
+      "key": "DPDQK-H94J9-TWMTR-K2K69-FRKHM",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 68,
+      "name": "Windows XP Pro",
+      "key": "PXV3X-T8MP7-D3XFW-2327C-VPDQ8",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 69,
+      "name": "Windows XP Pro",
+      "key": "BBY46-G888F-PKWW6-X4CVD-CGF43",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 70,
+      "name": "Windows XP Pro",
+      "key": "QG4B8-96M7K-QB8PY-WH42C-KP6XJ",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 71,
+      "name": "Windows XP Pro",
+      "key": "J2C8K-83GRM-269TM-RHW43-P7CDQ",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 72,
+      "name": "Windows XP Pro",
+      "key": "JMD9T-8C93Q-MDPKT-X9HJX-B64RJ",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 73,
+      "name": "Windows XP Pro",
+      "key": "M8DPF-XT324-YBKK9-3VF8C-M2X78",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 74,
+      "name": "Windows XP Pro",
+      "key": "TT6M7-RCMJK-RW433-PYDQR-2R8FD",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 75,
+      "name": "Windows XP Pro",
+      "key": "FW2QC-KCT97-2XYFK-CF9G4-MG79Q",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 76,
+      "name": "Windows XP Pro",
+      "key": "JHJ6R-BM2QW-YKW49-J7GYC-PPD2W",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 77,
+      "name": "Windows XP Pro",
+      "key": "D86RX-TFGFT-GYXKM-3MQVX-43D73",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 78,
+      "name": "Windows XP Pro",
+      "key": "TFFF4-QP8Y3-JQQ3R-4MRGP-7FVWM",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 79,
+      "name": "Windows XP Pro",
+      "key": "QG6V8-DKTVK-24M6F-99M3Y-FQFTM",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 80,
+      "name": "Windows XP Pro",
+      "key": "HRXTR-FKTCV-X8QCH-D7PTH-KYYPB",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 81,
+      "name": "Windows XP Pro",
+      "key": "RD6W4-369DT-DMHQH-4RVKW-WY6PG",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 82,
+      "name": "Windows XP Pro",
+      "key": "KCQ9Q-FTBM4-6HTWV-M7DKM-T4BFB",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 83,
+      "name": "Windows XP Pro",
+      "key": "C82GJ-YH627-72GBT-R7XV7-M7Y4B",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 84,
+      "name": "Windows XP Pro",
+      "key": "HBJTW-HJ9HH-WJ27D-FFWFF-2VBH8",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 85,
+      "name": "Windows XP Pro",
+      "key": "K6C2K-KY62K-DQR84-RD4QV-QB74Q",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 86,
+      "name": "Windows XP Pro x64 SP2 VOL",
+      "key": "C4FPJ-HQCGP-QD3XC-2JF34-FT8Y6",
+      "edition": "Professional",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "64-bit SP2 VOL"
+    },
+    {
+      "id": 87,
+      "name": "Windows XP Home",
+      "key": "JT42G-DDBCX-WTDMB-8WCT2-JGGH8",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home Edition"
+    },
+    {
+      "id": 88,
+      "name": "Windows XP Home",
+      "key": "V7BWD-G9YR6-9FG87-8Q2HV-YJGTG",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home Edition"
+    },
+    {
+      "id": 89,
+      "name": "Windows XP Home",
+      "key": "PW6PT-TCGBR-HKTCT-GKKY6-QGK86",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home Edition"
+    },
+    {
+      "id": 90,
+      "name": "Windows XP Home",
+      "key": "G7BR9-8QV29-3QFHP-F84WG-X9PYQ",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home Edition"
+    },
+    {
+      "id": 91,
+      "name": "Windows XP Home",
+      "key": "VTYH4-P88R2-MW38B-Q62KT-48F7Y",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home Edition"
+    },
+    {
+      "id": 92,
+      "name": "Windows XP Home",
+      "key": "GQFP7-XCJ6K-GVQDY-BVMTK-V2JKY",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home Edition"
+    },
+    {
+      "id": 93,
+      "name": "Windows XP Home",
+      "key": "VRWXX-QM4XW-J6R3P-8FK3W-V64FT",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home Edition"
+    },
+    {
+      "id": 94,
+      "name": "Windows XP Home",
+      "key": "KQXXH-YW4QM-B84W8-296FX-6XRDW",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home Edition"
+    },
+    {
+      "id": 95,
+      "name": "Windows XP Home",
+      "key": "XJFG6-2GH83-87QQJ-33F4K-K7HBB",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home Edition"
+    },
+    {
+      "id": 96,
+      "name": "Windows XP Home",
+      "key": "BQJG2-2MJT7-H7F6K-XW98B-4HQRQ",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home Edition"
+    },
+    {
+      "id": 97,
+      "name": "Windows XP Home",
+      "key": "HBQ3Y-BHDWT-KQMDP-K3TXC-FX2WT",
+      "edition": "Home",
+      "version": "XP",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Home Edition"
+    },
+    {
+      "id": 98,
+      "name": "Windows Vista",
+      "key": "48R7R-2QKRQ-HQW22-HXQQR-TDCR9",
+      "edition": "Business/Enterprise",
+      "version": "Vista",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 99,
+      "name": "Windows Vista",
+      "key": "48TXD-6XV46-DWC8X-QK3KW-FTDDB",
+      "edition": "Business/Enterprise",
+      "version": "Vista",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 100,
+      "name": "Windows Vista",
+      "key": "X9P2K-MGK4R-M4Y9Y-T9GKX-JFHFR",
+      "edition": "Business/Enterprise",
+      "version": "Vista",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 101,
+      "name": "Windows 7 Ultimate",
+      "key": "RHTBY-VWY6D-QJRJ9-JGQ3X-Q2289",
+      "edition": "Ultimate",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 102,
+      "name": "Windows 7 Ultimate",
+      "key": "V77DJ-CT8WB-Y3GXT-X3FBP-6F987",
+      "edition": "Ultimate",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 103,
+      "name": "Windows 7 Ultimate",
+      "key": "JC7BV-94FD2-D86PH-XRMHR-BXKDG",
+      "edition": "Ultimate",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 104,
+      "name": "Windows 7 Ultimate",
+      "key": "PRG2C-6MTQ2-RPFKB-QFJRR-CDM36",
+      "edition": "Ultimate",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 105,
+      "name": "Windows 7 Ultimate",
+      "key": "V4YG2-6BTBQ-YWBBJ-KWHVM-YB2T3",
+      "edition": "Ultimate",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 106,
+      "name": "Windows 7 Ultimate",
+      "key": "BR6G7-729GM-DQDQW-F9M4P-MM2JX",
+      "edition": "Ultimate",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 107,
+      "name": "Windows 7 Ultimate",
+      "key": "J6XG4-8JFTF-43CHH-8Q2VW-KHQH6",
+      "edition": "Ultimate",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 108,
+      "name": "Windows 7 Ultimate",
+      "key": "YQMCM-3W6TK-YXP66-GKCJV-PX7PH",
+      "edition": "Ultimate",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 109,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "MKKRJ-CBYG7-MK2Y4-DXHT6-8VCJB",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 110,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "X9FM3-T6G7T-VW774-JHFBH-T2YP2",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 111,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "FKRF7-G3Y9V-2WF2B-46VMF-DXDBR",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 112,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "2MKGR-8V87C-CQXCH-J694X-KFJH9",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 113,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "PM32W-WQ49H-Q6D2G-H8FJD-2MCMX",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 114,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "J2WGT-WMCC2-JHQPX-M7XTM-3RWMK",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 115,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "9GW7Y-2V62H-7XM4C-6RWMX-88KBH",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 116,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "GJHJP-GCJBW-7BW74-XJGCF-VTRPR",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 117,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "C8XWR-DTDG6-FYHBR-3X69P-CMM62",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online/Phone activation"
+    },
+    {
+      "id": 118,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "HRC3W-9BJPT-GFH7K-WMCWG-9KXT9",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 119,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "J7GFT-BDTWH-287FT-J8KYM-KTRGV",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 120,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "HVDC4-M6C46-6RPBY-68M3C-GYB28",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 121,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "TVB86-PRD33-R337R-XWW8Y-GHRPX",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online/Phone activation"
+    },
+    {
+      "id": 122,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "6M4CX-CKJDR-RYFTR-CDDGP-79CPH",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 123,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "3XP64-DQFKB-96CBW-DXXF7-WTXJ7",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 124,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "C9W2K-7H4B8-BB39M-9GGGH-MJJPV",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 125,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "J3RQW-CQVT9-MF44G-3G6JF-V6CCV",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 126,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "J9XT3-K6PWT-XXKR9-6QR8M-QVJRF",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online/Phone activation"
+    },
+    {
+      "id": 127,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "MCKKC-MTPMR-J63B3-8FXF8-KTVPB",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Online activation"
+    },
+    {
+      "id": 128,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "26FMV-TXQM6-6244R-4FVCM-YYD79",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 129,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "2MK2M-W7377-XKM7K-DK9PF-CRVVQ",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 130,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "2RKR3-4322Q-XCV4K-JGDRX-BMW4F",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 131,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "2TJ3R-4FXQ4-3RR9K-WG9P7-28D6W",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 132,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "499M9-46R4P-8FYFX-9HJF6-7DDC3",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 133,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "49HFF-W6R76-7H4GF-464HH-K3KJX",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 134,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "6C33B-27X6M-HPCKP-48VBH-69RQX",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 135,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "6DHT8-MTM82-XMDG8-2RDKF-DQ8DK",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 136,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "6K3TR-MH7RK-YMGDY-RRYH7-C3VXF",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 137,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "77M2R-9WHXD-6XT9P-PG4TT-MDC73",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 138,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "7KD2C-QD92G-QYFTF-P3YQC-YP6CB",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 139,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "7PJDW-PVCMC-2VP43-HQ384-RKYDK",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 140,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "9G4K4-RPDWT-6C7B2-XBVMG-GXDXV",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 141,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "BBK3Y-BJF42-749BK-QG92M-89776",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 142,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "BPVBF-T9MDF-FGHPB-V7V2C-VT6P3",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 143,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "C9B49-88XX4-W4R2K-DD6KT-WHT8M",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 144,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "CMT36-38CTF-2PPBK-XD2MV-M92DJ",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 145,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "D3QRY-CW234-KRPX9-W8XGR-R3229",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 146,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "D6824-HYF78-YQ7HQ-8PKPM-GWGBM",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 147,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "FHKXR-WCPQW-D644P-R2BJQ-6KHV7",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 148,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "GCY9J-Y6Q86-QM4PW-YFVMV-7XGFG",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 149,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "GRX77-JTGRW-H4PDF-MFKVM-CP6V6",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 150,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "GV443-KYXVW-B3FGM-QXXBW-XRQC6",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 151,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "H9JWP-8PDWX-6XDGV-YDMC4-KYB2G",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 152,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "HWYTW-8FPTC-8D4B2-3BXBQ-T7FHT",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 153,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "J3HR7-WKP8T-VP8HT-73CMG-98H4V",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 154,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "J6HW6-HJP8V-MJK6J-YPRDV-KPQ28",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 155,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "J898F-T8F6Y-2Y2DB-73WCG-CBXJT",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 156,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "J8BCC-HR9KY-4WWX6-BYDYC-6Y89J",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 157,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "KFPRR-FX6TD-C7WJM-VY8FD-46T8F",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 158,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "KJJ29-66Q4V-MQBB6-XGBGJ-G98GP",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 159,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "MJ2CV-6RB44-M28VV-YD28D-QPPYH",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 160,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "MKBX6-6WBDD-HD8GR-7DCJV-K6HMR",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 161,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "MTWVG-GV6G8-VGTY4-Q2YKW-FTQH8",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 162,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "MWR4V-BQ6V3-6VHHC-T9WT4-3C8TG",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 163,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "PQ7FT-G8RT2-T9PFG-2TDG3-BVXRR",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 164,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "PR9JT-V7XR7-WWQ7B-GG4DF-B4V37",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 165,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "PRQKM-RY64P-G4QPD-9HDV4-DKBYY",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 166,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "PW8JG-BGG2M-4MQ6W-R2Q7H-FDCMG",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 167,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "Q7WB6-VPVB7-CP4WP-MYX2P-MB2WC",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 168,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "RCDB3-JM4C6-X74Y9-VHHX8-8FWHB",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 169,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "RDWMX-CR7KW-HQHW8-4K4W8-H867Q",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 170,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "TJ63T-RPDB7-TDWV4-TD9HX-99T8W",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 171,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "TKQ3J-DV3RP-Q3H86-382RC-FRM9R",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 172,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "W87PW-CGD7F-6HRKP-4VHPC-VQXTJ",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 173,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "YBPH4-JV7K9-M6Y7W-XRKJQ-FDHV3",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 174,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "YCPC3-GBYYF-7F9BQ-WV6CV-V6RF9",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 175,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "YFTMB-7TPBK-MJRP6-7PRWX-PK2P7",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 176,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "YHRFH-KC292-DRQ3P-G6C79-4CXVY",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 177,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "YJTT8-XRQVG-23DHV-XTJJ3-9RJB2",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 178,
+      "name": "Windows 7 Pro/Enterprise",
+      "key": "YRRHH-Y9GRD-2M2FH-XHDVW-QCB6T",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Offline activation"
+    },
+    {
+      "id": 179,
+      "name": "Windows 7 Pro/Enterprise VL",
+      "key": "33PXH-7Y6KF-2VJC9-XBBR8-HVTHH",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "VL",
+      "arch": "x86/x64",
+      "notes": "Volume License"
+    },
+    {
+      "id": 180,
+      "name": "Windows 7 Pro",
+      "key": "TD7PK-BMQYJ-HQ44X-VJTMD-WKB4D",
+      "edition": "Professional",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Retail+VL"
+    },
+    {
+      "id": 181,
+      "name": "Windows 7 Pro",
+      "key": "RHY9K-QYWBC-8DTD9-FXJCH-47RTQ",
+      "edition": "Professional",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Retail+VL"
+    },
+    {
+      "id": 182,
+      "name": "Windows 7 Pro",
+      "key": "TBHWG-FYMC3-GVTF7-B38K2-JQMKV",
+      "edition": "Professional",
+      "version": "7",
+      "type": "MAK",
+      "arch": "x86/x64",
+      "notes": "Retail+VL"
+    },
+    {
+      "id": 183,
+      "name": "Windows 7",
+      "key": "FKB8J-T6PJ4-P9WCD-6RJVY-YJ2JF",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 184,
+      "name": "Windows 7",
+      "key": "J7638-TH4G8-M26DM-BVMMY-FGGRT",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 185,
+      "name": "Windows 7",
+      "key": "PVR3C-F7DY6-BQ9VM-TX8XW-PRQK4",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 186,
+      "name": "Windows 7",
+      "key": "VKCHR-V27TG-RX42T-GW77W-8FPJG",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 187,
+      "name": "Windows 7",
+      "key": "7M4J4-T84WK-G2MJ4-4344Q-C262K",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 188,
+      "name": "Windows 7",
+      "key": "BXCF6-VJH2F-QXVB2-RVC3Q-RFVDB",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 189,
+      "name": "Windows 7",
+      "key": "Q8MGF-JFJ67-HRHPP-PJHW7-P8B4W",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 190,
+      "name": "Windows 7",
+      "key": "PRP24-C66WQ-6KH43-83P9M-KRQK8",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 191,
+      "name": "Windows 7",
+      "key": "PPH4P-JYK6Q-J46QP-3TRCD-QGKTG",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 192,
+      "name": "Windows 7",
+      "key": "C4WM6-JGDHH-6HQM3-RGD9D-PXVFR",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 193,
+      "name": "Windows 7",
+      "key": "MFQ2Q-7C8KX-VRWQB-FX26V-7D9DJ",
+      "edition": "Pro/Enterprise",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 194,
+      "name": "Windows 7 Home Premium",
+      "key": "P3VBT-2QBBP-BT9TQ-GQQ8H-M9KV4",
+      "edition": "Home Premium",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 195,
+      "name": "Windows 7 Home Premium",
+      "key": "P6MRV-3BTBR-D6PMM-93TH4-VRPVJ",
+      "edition": "Home Premium",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 196,
+      "name": "Windows 7 Home Premium",
+      "key": "3GKRG-6M2QP-GM4RH-HTBVK-JRHCK",
+      "edition": "Home Premium",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 197,
+      "name": "Windows 7 Home Premium",
+      "key": "8W6KB-PTFWM-VWB9F-94R8M-29466",
+      "edition": "Home Premium",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 198,
+      "name": "Windows 7 Home Premium",
+      "key": "8YTGY-8HXKM-MX422-DTJDC-B8DR3",
+      "edition": "Home Premium",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 199,
+      "name": "Windows 7 Home Premium",
+      "key": "F8WQ2-FJWKX-P6GJR-6GJ4H-493XH",
+      "edition": "Home Premium",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 200,
+      "name": "Windows 7 Home Premium",
+      "key": "HX6M6-GRMMD-GWTXW-VC4MF-H7VFJ",
+      "edition": "Home Premium",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 201,
+      "name": "Windows 7 Home Premium",
+      "key": "PVWMY-TJ7FH-Q6G8Y-JXW9F-V8RR7",
+      "edition": "Home Premium",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 202,
+      "name": "Windows 7 Home Premium",
+      "key": "TJM3P-VKWMB-BTKDD-HTRBK-HGHJQ",
+      "edition": "Home Premium",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 203,
+      "name": "Windows 7 Home Premium",
+      "key": "YP4CJ-CY34B-7Q8CD-HQ3VR-X6D8X",
+      "edition": "Home Premium",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 204,
+      "name": "Windows 7 Home Basic",
+      "key": "D9Y8H-4HW6B-26GDT-2CVPB-CDB9P",
+      "edition": "Home Basic",
+      "version": "7",
+      "type": "Retail",
+      "arch": "x86/x64",
+      "notes": "Phone activation"
+    },
+    {
+      "id": 205,
+      "name": "Windows 8.1 Pro",
+      "key": "GCRJD-8NW9H-F2CDX-CCM8D-9D6T9",
+      "edition": "Pro",
+      "version": "8.1",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 206,
+      "name": "Windows 8.1 Enterprise",
+      "key": "MHF9N-XY6XB-WVXMC-BTDCT-MKKG7",
+      "edition": "Enterprise",
+      "version": "8.1",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 207,
+      "name": "Windows 10 Pro",
+      "key": "W269N-WFGWX-YVC9B-4J6C9-T83GX",
+      "edition": "Pro",
+      "version": "10",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 208,
+      "name": "Windows 10 Home",
+      "key": "TX9XD-98N7V-6WMQ6-BX7FG-H8Q99",
+      "edition": "Home",
+      "version": "10",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 209,
+      "name": "Windows 10 Enterprise",
+      "key": "NPPR9-FWDCX-D2C8J-H872K-2YT43",
+      "edition": "Enterprise",
+      "version": "10",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 210,
+      "name": "Windows 10 Education",
+      "key": "NW6C2-QMPVW-D7KKK-3GKT6-VCFB2",
+      "edition": "Education",
+      "version": "10",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 211,
+      "name": "Windows 10 Pro N",
+      "key": "MH37W-N47XK-V7XM9-C7227-GCQG9",
+      "edition": "Pro N",
+      "version": "10",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "N edition - no media player"
+    },
+    {
+      "id": 212,
+      "name": "Windows 10 Enterprise LTSC 2021",
+      "key": "M7XTQ-FN8P6-TTKYV-9D4CC-J462D",
+      "edition": "Enterprise LTSC",
+      "version": "10",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "Long-Term Servicing Channel"
+    },
+    {
+      "id": 213,
+      "name": "Windows 10 IoT Enterprise LTSC 2021",
+      "key": "QPM6N-7J2WJ-P88HH-P3YRH-YY74H",
+      "edition": "IoT Enterprise LTSC",
+      "version": "10",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "IoT devices"
+    },
+    {
+      "id": 214,
+      "name": "Windows 11 Pro",
+      "key": "VK7JG-NPHTM-C97JM-9MPGT-3V66T",
+      "edition": "Pro",
+      "version": "11",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 215,
+      "name": "Windows 11 Home",
+      "key": "YTMG3-N6DKC-DKB77-7M9GH-8HVX7",
+      "edition": "Home",
+      "version": "11",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 216,
+      "name": "Windows 11 Enterprise N",
+      "key": "DPH2V-TTNVB-4X9Q3-TJR4H-KHJW4",
+      "edition": "Enterprise N",
+      "version": "11",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": "N edition - no media player"
+    },
+    {
+      "id": 217,
+      "name": "Windows 11 Pro for Workstations",
+      "key": "NRG8B-VKK3Q-CXVCJ-9G2XF-6Q84J",
+      "edition": "Pro for Workstations",
+      "version": "11",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 218,
+      "name": "Windows Server 2025 Standard",
+      "key": "MFY9F-XBN2F-TFMPM-2W8MD-7HKW6",
+      "edition": "Standard",
+      "version": "Server 2025",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 219,
+      "name": "Windows Server 2025 Datacenter",
+      "key": "2KNJJ-33Y9H-2GXYG-XKJ3M-W4HFJ",
+      "edition": "Datacenter",
+      "version": "Server 2025",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 220,
+      "name": "Windows Server 2022 Standard",
+      "key": "VDYBN-27WPP-V4HQT-9VMD4-VMK7H",
+      "edition": "Standard",
+      "version": "Server 2022",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 221,
+      "name": "Windows Server 2022 Datacenter",
+      "key": "WX4NM-KYWYW-QJJR4-XV3QB-6VM33",
+      "edition": "Datacenter",
+      "version": "Server 2022",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 222,
+      "name": "Windows 7 Professional",
+      "key": "FJ82H-XT6CR-J8D7P-XQJJ2-GPDD4",
+      "edition": "Professional",
+      "version": "7",
+      "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    }
+  ]
+}
