@@ -1,6 +1,6 @@
 {
   "updated": "2026-05-14",
-  "total": 222,
+  "total": 275,
   "keys": [
     {
       "id": 1,
@@ -2219,6 +2219,536 @@
       "edition": "Professional",
       "version": "7",
       "type": "Generic",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 223,
+      "name": "Windows 11 Home N (RTM)",
+      "key": "4CPRK-NM3K3-X6XXQ-RXX86-WXCHW",
+      "edition": "Home N",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 224,
+      "name": "Windows 11 Home Single Language (RTM)",
+      "key": "BT79Q-G7N6G-PGBYW-4YWX6-6F4BT",
+      "edition": "Home Single Language",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 225,
+      "name": "Windows 11 Home Country Specific (RTM)",
+      "key": "N2434-X9D7W-8PF6X-8DV9T-8TYMD",
+      "edition": "Home Country Specific",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 226,
+      "name": "Windows 11 Pro N (RTM)",
+      "key": "2B87N-8KFHP-DKV6R-Y2C8J-PKCKT",
+      "edition": "Pro N",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 227,
+      "name": "Windows 11 Pro for Workstations (RTM)",
+      "key": "DXG7C-N36C4-C4HTG-X4T3X-2YV77",
+      "edition": "Pro for Workstations",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 228,
+      "name": "Windows 11 Pro for Workstations N (RTM)",
+      "key": "WYPNQ-8C467-V2W6J-TX4WX-WT2RQ",
+      "edition": "Pro for Workstations N",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 229,
+      "name": "Windows 11 Pro Education (RTM)",
+      "key": "8PTT6-RNW4C-6V7J2-C2D3X-MHBPB",
+      "edition": "Pro Education",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 230,
+      "name": "Windows 11 Pro Education N (RTM)",
+      "key": "GJTYN-HDMQY-FRR76-HVGC7-QPF8P",
+      "edition": "Pro Education N",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 231,
+      "name": "Windows 11 Education (RTM)",
+      "key": "YNMGQ-8RYV3-4PGQ3-C8XTP-7CFBY",
+      "edition": "Education",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 232,
+      "name": "Windows 11 Education N (RTM)",
+      "key": "84NGF-MHBT6-FXBX8-QWJK7-DRR8H",
+      "edition": "Education N",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 233,
+      "name": "Windows 11 Enterprise (RTM)",
+      "key": "XGVPP-NMH47-7TTHJ-W3FW7-8HV2C",
+      "edition": "Enterprise",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 234,
+      "name": "Windows 11 Enterprise N (RTM)",
+      "key": "WGGHN-J84D6-QYCPR-T7PJ7-X766F",
+      "edition": "Enterprise N",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 235,
+      "name": "Windows 11 Enterprise G N (RTM)",
+      "key": "FW7NV-4T673-HF4VX-9X4MM-B4H4T",
+      "edition": "Enterprise G N",
+      "version": "11",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 236,
+      "name": "Windows 11 Home N (KMS)",
+      "key": "3KHY7-WNT83-DGQKR-F7HPR-844BM",
+      "edition": "Home N",
+      "version": "11",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 237,
+      "name": "Windows 11 Home Single Language (KMS)",
+      "key": "7HNRX-D7KGG-3K4RQ-4WPJ4-YTDFH",
+      "edition": "Home Single Language",
+      "version": "11",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 238,
+      "name": "Windows 11 Home Country Specific (KMS)",
+      "key": "PVMJN-6DFY6-9CCP6-7BKTT-D3WVR",
+      "edition": "Home Country Specific",
+      "version": "11",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 239,
+      "name": "Windows 11 Pro for Workstations N (KMS)",
+      "key": "9FNHH-K3HBT-3W4TD-6383H-6XYWF",
+      "edition": "Pro for Workstations N",
+      "version": "11",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 240,
+      "name": "Windows 11 Pro Education (KMS)",
+      "key": "6TP4R-GNPTD-KYYHQ-7B7DP-J447Y",
+      "edition": "Pro Education",
+      "version": "11",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 241,
+      "name": "Windows 11 Pro Education N (KMS)",
+      "key": "YVWGF-BXNMC-HTQYQ-CPQ99-66QFC",
+      "edition": "Pro Education N",
+      "version": "11",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 242,
+      "name": "Windows 11 Education N (KMS)",
+      "key": "2WH4N-8QGBV-H22JP-CT43Q-MDWWJ",
+      "edition": "Education N",
+      "version": "11",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 243,
+      "name": "Windows 11 Enterprise G (KMS)",
+      "key": "YYVX9-NTFWV-6MDM3-9PT4T-4M68B",
+      "edition": "Enterprise G",
+      "version": "11",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 244,
+      "name": "Windows 11 Enterprise G N (KMS)",
+      "key": "44RPN-FTY23-9VTTB-MP9BX-T84FV",
+      "edition": "Enterprise G N",
+      "version": "11",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 245,
+      "name": "Windows 11 Enterprise N LTSC 2019 (KMS)",
+      "key": "92NFX-8DJQP-P6BBQ-THF9C-7CG2H",
+      "edition": "Enterprise N LTSC",
+      "version": "11",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": "LTSC 2019"
+    },
+    {
+      "id": 246,
+      "name": "Windows 10 Home (Default)",
+      "key": "46J3N-RY6B3-BJFDY-VBFT9-V22HG",
+      "edition": "Home",
+      "version": "10",
+      "type": "Default",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 247,
+      "name": "Windows 10 Home N (Default)",
+      "key": "PGGM7-N77TC-KVR98-D82KJ-DGPHV",
+      "edition": "Home N",
+      "version": "10",
+      "type": "Default",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 248,
+      "name": "Windows 10 Pro (Default)",
+      "key": "RHGJR-N7FVY-Q3B8F-KBQ6V-46YP4",
+      "edition": "Pro",
+      "version": "10",
+      "type": "Default",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 249,
+      "name": "Windows 10 SL (Default)",
+      "key": "GH37Y-TNG7X-PP2TK-CMRMT-D3WV4",
+      "edition": "Single Language",
+      "version": "10",
+      "type": "Default",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 250,
+      "name": "Windows 10 CHN SL (Default)",
+      "key": "68WP7-N2JMW-B676K-WR24Q-9D7YC",
+      "edition": "China Single Language",
+      "version": "10",
+      "type": "Default",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 251,
+      "name": "Windows 10 Home (OEM 3.0)",
+      "key": "37GNV-YCQVD-38XP9-T848R-FC2HD",
+      "edition": "Home",
+      "version": "10",
+      "type": "OEM Activation 3.0",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 252,
+      "name": "Windows 10 Home N (OEM 3.0)",
+      "key": "33CY4-NPKCC-V98JP-42G8W-VH636",
+      "edition": "Home N",
+      "version": "10",
+      "type": "OEM Activation 3.0",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 253,
+      "name": "Windows 10 Pro (OEM 3.0)",
+      "key": "NF6HC-QH89W-F8WYV-WWXV4-WFG6P",
+      "edition": "Pro",
+      "version": "10",
+      "type": "OEM Activation 3.0",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 254,
+      "name": "Windows 10 Pro N (OEM 3.0)",
+      "key": "NH7W7-BMC3R-4W9XT-94B6D-TCQG3",
+      "edition": "Pro N",
+      "version": "10",
+      "type": "OEM Activation 3.0",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 255,
+      "name": "Windows 10 SL (OEM 3.0)",
+      "key": "NTRHT-XTHTG-GBWCG-4MTMP-HH64C",
+      "edition": "Single Language",
+      "version": "10",
+      "type": "OEM Activation 3.0",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 256,
+      "name": "Windows 10 CHN SL (OEM 3.0)",
+      "key": "7B6NC-V3438-TRQG7-8TCCX-H6DDY",
+      "edition": "China Single Language",
+      "version": "10",
+      "type": "OEM Activation 3.0",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 257,
+      "name": "Windows 10 S (RTM)",
+      "key": "3NF4D-GF9GY-63VKH-QRC3V-7QW8P",
+      "edition": "S",
+      "version": "10",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 258,
+      "name": "Windows 10 Enterprise S (RTM)",
+      "key": "NK96Y-D9CD8-W44CQ-R8YTK-DYJWX",
+      "edition": "Enterprise S",
+      "version": "10",
+      "type": "Generic RTM",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 259,
+      "name": "Windows 10 Enterprise S (KMS)",
+      "key": "FWN7H-PF93Q-4GGP8-M8RF3-MDWWW",
+      "edition": "Enterprise S",
+      "version": "10",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 260,
+      "name": "Windows 10 Enterprise 2015 LTSB (KMS)",
+      "key": "WNMTR-4C88C-JK8YV-HQ7T2-76DF9",
+      "edition": "Enterprise LTSC",
+      "version": "10",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": "2015 LTSB"
+    },
+    {
+      "id": 261,
+      "name": "Windows 10 Enterprise 2015 LTSB N (KMS)",
+      "key": "2F77B-TNFGY-69QQF-B8YKP-D69TJ",
+      "edition": "Enterprise N LTSB",
+      "version": "10",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": "2015 LTSB"
+    },
+    {
+      "id": 262,
+      "name": "Windows 10 Enterprise LTSB 2016 (KMS)",
+      "key": "DCPHK-NFMTC-H88MJ-PFHPY-QJ4BJ",
+      "edition": "Enterprise LTSB",
+      "version": "10",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": "2016 LTSB"
+    },
+    {
+      "id": 263,
+      "name": "Windows 10 Enterprise N LTSB 2016 (KMS)",
+      "key": "QFFDN-GRT3P-VKWWX-X7T3R-8B639",
+      "edition": "Enterprise N LTSB",
+      "version": "10",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": "2016 LTSB"
+    },
+    {
+      "id": 264,
+      "name": "Windows Server 2016 Datacenter (KMS)",
+      "key": "CB7KF-BWN84-R7R2Y-793K2-8XDDG",
+      "edition": "Datacenter",
+      "version": "Server 2016",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 265,
+      "name": "Windows Server 2016 Standard (KMS)",
+      "key": "WC2BQ-8NRM3-FDDYY-2BFGV-KHKQY",
+      "edition": "Standard",
+      "version": "Server 2016",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 266,
+      "name": "Windows Server 2016 Essentials (KMS)",
+      "key": "JCKRF-N37P4-C2D82-9YXRT-4M63B",
+      "edition": "Essentials",
+      "version": "Server 2016",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 267,
+      "name": "Windows Server 2019 Datacenter (KMS)",
+      "key": "WMDGN-G9PQG-XVVXX-R3X43-63DFG",
+      "edition": "Datacenter",
+      "version": "Server 2019",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 268,
+      "name": "Windows Server 2019 Standard (KMS)",
+      "key": "N69G4-B89J2-4G8F4-WWYCC-J464C",
+      "edition": "Standard",
+      "version": "Server 2019",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 269,
+      "name": "Windows Server 2019 Essentials (KMS)",
+      "key": "WVDHN-86M7X-466P6-VHXV7-YY726",
+      "edition": "Essentials",
+      "version": "Server 2019",
+      "type": "KMS Client",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 270,
+      "name": "Windows 8 (Preinstall)",
+      "key": "46V6N-VCBYR-KT9KT-6Y4YF-QGJYH",
+      "edition": "Core",
+      "version": "8",
+      "type": "Preinstall",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 271,
+      "name": "Windows 8 Professional (Preinstall)",
+      "key": "V7C3N-3W6CM-PDKR2-KW8DQ-RJMRD",
+      "edition": "Professional",
+      "version": "8",
+      "type": "Preinstall",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 272,
+      "name": "Windows 8 N (Preinstall)",
+      "key": "7QNT4-HJDDR-T672J-FBFP4-2J8X9",
+      "edition": "N",
+      "version": "8",
+      "type": "Preinstall",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 273,
+      "name": "Windows 8 Professional N (Preinstall)",
+      "key": "4NX4X-C98R3-KBR22-MGBWC-D667X",
+      "edition": "Professional N",
+      "version": "8",
+      "type": "Preinstall",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 274,
+      "name": "Windows 8 Single Language (Preinstall)",
+      "key": "NH7GX-2BPDT-FDPBD-WD893-RJMQ4",
+      "edition": "Single Language",
+      "version": "8",
+      "type": "Preinstall",
+      "arch": "x86/x64",
+      "notes": ""
+    },
+    {
+      "id": 275,
+      "name": "Windows 8.1 Preview (Preinstall)",
+      "key": "NTTX3-RV7VB-T7X7F-WQYYY-9Y92",
+      "edition": "Preview",
+      "version": "8.1",
+      "type": "Preinstall",
       "arch": "x86/x64",
       "notes": ""
     }
